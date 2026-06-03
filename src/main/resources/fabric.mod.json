@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "avniors_simple_tech",
+	"version": "${version}",
+	"name": "avniors_simple_tech",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/avniors_simple_tech/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.avnior.avniors_simple_tech.Avniors_simple_tech"
+		],
+		"client": [
+			"com.avnior.avniors_simple_tech.client.Avniors_simple_techClient"
+		]
+	},
+	"mixins": [
+		"avniors_simple_tech.mixins.json",
+		{
+			"config": "avniors_simple_tech.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
