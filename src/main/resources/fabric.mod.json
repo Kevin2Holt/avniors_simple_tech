@@ -1,22 +1,22 @@
 {
 	"schemaVersion": 1,
 	"id": "avniors_simple_tech",
-	"version": "${version}",
+	"version": "0.0.1",
 	"name": "avniors_simple_tech",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "A tech mod based in simply automating everything.",
 	"authors": [
-		"Me!"
+		"Avnior"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/Kevin2Holt/avniors_simple_tech"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/avniors_simple_tech/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.avnior.avniors_simple_tech.Avniors_simple_tech"
+			"com.avnior.avniors_simple_tech.Init"
 		],
 		"client": [
 			"com.avnior.avniors_simple_tech.client.Avniors_simple_techClient"
@@ -30,7 +30,7 @@
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.19.3",
+		"fabricloader": ">=0.19.2",
 		"minecraft": "~26.1.2",
 		"java": ">=25",
 		"fabric-api": "*"

@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "avniors_simple_tech:item/basic_circuit"
+	}
+}
