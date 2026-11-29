@@ -1,9 +1,20 @@
-# avniors_simple_tech
+# Avnior's Simple Tech
 
-## Setup
+A Fabric tech mod built around simply automating everything.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## Versions
 
-## License
+| Component | Version |
+|---|---|
+| Minecraft | 26.3 |
+| Fabric Loader | 0.19.5 |
+| Fabric API | 0.160.5+26.3 |
+| Loom | 1.17 |
+| Gradle | 9.6.0 |
+| Java | 25 |
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+## Build
+
+	./gradlew build
+
+The mod jar lands in `build/libs/`. Run a dev client with `./gradlew runClient`.
